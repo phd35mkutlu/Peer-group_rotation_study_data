@@ -1,0 +1,4 @@
+# Exact versions used to produce the reference data set (Python 3.13)
+numpy==2.3.3
+pandas==2.3.3
+pyarrow==21.0.0
